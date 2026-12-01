@@ -1,6 +1,6 @@
 name: Hello World
 on: [push]
 jobs:
-    hello-job:
+  hello-job:
     steps:
-        - run: echo "Hello"
+    - run: echo "Hello"
